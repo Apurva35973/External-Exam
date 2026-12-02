@@ -1,0 +1,1 @@
+Hello, I am Apurva Rajiv Shinde. I am currently pursuing a B.Tech degree in Artificial Intelligence and Data Science at D.K.T.E college Ichalkaranji.
